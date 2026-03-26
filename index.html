@@ -9,7 +9,7 @@ We are borrowing this template for use with the capstone program
 
 <html lang="en">
 <head>
-  <title>STUDENT STUDENTSON</title> <!-- EDIT YOUR NAME HERE -->
+  <title>Kevin</title> <!-- EDIT YOUR NAME HERE -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
@@ -64,51 +64,62 @@ We are borrowing this template for use with the capstone program
 					<p>The goal is to give potential employers some idea of who you are (to convince them that you are skilled, professional, and personable!) 
 					-->
 			
-			                <p> (EXAMPLE) I'm a Master's Student in Biostatistics at the University of Washington. I have a Bachelor's degree in mathematics from Pomona College. My past experiences include an internship at Genentech where I developed and employed methodology for differential gene expression testing using paraffin embedded tissue; as well as a collaborative experience with the <a href="https://www.cff.org/researchers/therapeutics-development-network"> Therapeutics Development Network </a> supporting the design of randomized interventional trials for cystic fibrosis. </p>
-					
-					<p> I am broadly interested in Biostatistics and Data Science, and enjoy the process of engaging domain science, statistical models and programmatic data analysis. </p>
+			                <p> Biostatistician with a strong foundation on statistical inference, focused on model selection, target parameter estimation and statistical methods in spatial epidemiology for public health applications. </p>
+					<h2> About Me</h2>
+					<p>I am trained in statistical inference and advanced biostatical methods with a strong emphasis on selecting appropriate models based on the research question and target parameter, hypothesis testing. Besides teaching statistics/biostatistics my work also focuses on applying rigorous statistical thinking to real world health data including spatial disease mapping, Small Area Estimation(SAE) and survey sampling </p>
+					<p> I am broadly interested in Biostatistics, Data science, statistical inference and spatial epidemiology with focus on applying advanced statistical methods to public health data and disease surveillance. </p>
 			
-					<p> For more information about me, please check out my <a href="resume.pdf">resume</a>, or reach out via email or <a href="https://www.linkedin.com/in/noah-simon-04bb83bb">linkedin</a>.
+					<p> For more information about me, please check out my <a href="resume.pdf" target="_blank">Resume</a>, or reach out via email or <a href="https://www.linkedin.com/in/kevin-simiyu-524b67215/" target="_blank">linkedin</a>.
 					
                 </div>
             </div> 
 
             <!-- Contact Info on the Sidebar -->
             <div class="col-md-4">
-                <div style="font-family: 'Oswald', sans-serif; font-size: 32px;"><b>Student Studentson</b></div><br>
-                <p><b>email-account@uw.edu</b><br>
+                <div style="font-family: 'Oswald', sans-serif; font-size: 32px;"><b>Kevin M Simiyu</b></div><br>
+                <p><b>kevsim98@uw.edu</b><br> <b>kevinmukubwa61@gmail.com</b> <br>
                 <p>Biostatistics Master's Student<br>
-		<p> University of Washington <br>
+		<p> University of Washington <br> Department of Statistics/Biostatistics <br> University of Nairobi<br> Faculty of Health Sciences <br> University of Nairobi <br>
                 </p>
             </div>
             
             
             <!-- Links on the Sidebar -->
             <div class="col-md-4" style="margin-top:2%">
-              <dd><a href="https://www.linkedin.com/in/noah-simon-04bb83bb">LinkedIn</a></dd>
+              <dd><a href="https://www.linkedin.com/in/kevin-simiyu-524b67215/">LinkedIn</a></dd>
             </div>
             
 		
 		            <!-- Projects -->
             <div class="col-md-8" style="height: 100vh;">    
                 <h2 id="projects">Projects</h2>
-		<strong>Differential expression analysis with paraffin embedded (FFPE) tissue</strong><br>
+		<strong>Determinants of Contraceptive Method Choices Among Married Muslim Women in Indonesia</strong><br>
                 <ul>
-                <li> Developed methods and software (in R) to calculate gene expression from probe-level microarray data using FFPE tissue samples. </li>
-		<li> Collaborated with biomarker scientists and employed this method/software to identify differentially expressed genes in breast tumor tissue (as compared to healthy control tissue).</li>
+                <li> Conducted a cross-sectional study analyzing data from the Demographic and Health Survey (DHS) to examine socio-demographic determinants influencing contraceptive choices</li>
+		
 		</ul>
-		<strong>Comparison of Machine Learning (ML) Methods for Survival Data</strong><br>
+		<strong>A Geospatial Comparative Analysis of Small Area Estimation Models for Antenatal Care Coverage in Kenya.</strong><br>
+				<p>Conducted a comparative analysis of small area estimation models, including spatial Fay-Harriot, ustratified cluster level, stratified cluster level and bayesian approaches to estimate antenatal care (ANC 4+) coverage across subnational regions in kenya.</p>
+				<p>The analysis focused on improving precision of estimates in areas with limited survey data, incorporating spatial structure to capture geographic variation and identify disparities in coverage</p>
+				<p><strong>Key Methods:</strong> Small Area Estimation, Spatial modelling, Bayesian inference (INLA)</p>
                 <ul>
-                <li> Developed a simulation study to compare ML methods for predicting survival outcome. </li>
-		<li> Wrote parallelized code (and deployed on AWS EC2) to efficiently run simulation study.</li>
+                
+					<img src="images/Rplot2bbb.png" width="600">
 		</ul>
-		<strong><a href = "https://github.com/nrs02004/Jiujitsu-ELO">Ranking Models for Jiujitsu Competitors</a></strong><br>
-                <ul>
-                <li> Developed R/C++ code for efficiently fitting penalized conditional logistic regression. </li>
-		<li> Applied this to a novel dataset with ~2.5k competitors and ~8k matches to identify top competitors.</li>
-		<li> Empirically explored the impact of tuning parameter selection in this problem. </li>
-		</ul>
-		    
+		
+		    <strong>Disease Mapping</strong><br>
+				<p>Disease mapping for lung cancer mortality data for men in Valencia region of Spain from 1991-2000</p>
+				<p>The main focus was risk estimation. Standardized Mortality Ratios(SMR) compare observed deaths to expected deaths in each area. Relative Risk(RR) mapping using bayesian spatial models( Besag-York-Mollie) to estimate smoothed RR to account for small population areas where raw rates fluctuate wildly.</p>
+				<p>Uncertainty mapping; Posterior SD for the mean RR and SE for the SMR to assess confidence in the RR and SMR estimates. Helps distinguish real hotspots from random fluctuations</p>
+				<p><strong>Key Methods:</strong>Disease Mapping, Relative Risk and SMR, Bayesian spatial modelling, Spatial data visualization</p>
+				<ul>
+					<img src="disease/Rplotcrf.png" width="600">
+					<img src="disease/Rplotp1.png" width="600">
+					<img src="disease/Rplotp2.png" width="600">
+					<img src="disease/Rplotp3.png" width="600">
+					<img src="disease/Rplot534.png" width="600">
+					<img src="disease/Rplot555.png" width="600">
+				</ul>
 
             </div>
 
